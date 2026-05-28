@@ -1,0 +1,14 @@
+# Bỏ qua thư mục chứa file biên dịch của Java (Eclipse/NetBeans/IntelliJ/Maven)
+/target/
+/out/
+/bin/
+*.class
+
+# Bỏ qua các file cấu hình riêng của VS Code và IDE khác
+/.vscode/
+/.idea/
+*.iml
+
+# Bỏ qua các file hệ thống không cần thiết
+.DS_Store
+Thumbs.db
